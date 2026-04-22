@@ -1,0 +1,178 @@
+{
+    "players": [
+        {
+            "number": 1,
+            "position": "GK",
+            "nationality": "EGY",
+            "name": "Mohamed Awad"
+        },
+        {
+            "number": 2,
+            "position": "DF",
+            "nationality": "EGY",
+            "name": "Ahmad Hossam"
+        },
+        {
+            "number": 3,
+            "position": "DF",
+            "nationality": "MAR",
+            "name": "Mahmoud Bentayg"
+        },
+        {
+            "number": 4,
+            "position": "DF",
+            "nationality": "EGY",
+            "name": "Omar Gaber(captain)"
+        },
+        {
+            "number": 5,
+            "position": "DF",
+            "nationality": "EGY",
+            "name": "Hossam Abdelmaguid"
+        },
+        {
+            "number": 6,
+            "position": "MF",
+            "nationality": "EGY",
+            "name": "Mahmoud Gehad"
+        },
+        {
+            "number": 7,
+            "position": "MF",
+            "nationality": "EGY",
+            "name": "Seif Gaafar"
+        },
+        {
+            "number": 9,
+            "position": "FW",
+            "nationality": "EGY",
+            "name": "Nasser Mansi"
+        },
+        {
+            "number": 11,
+            "position": "FW",
+            "nationality": "EGY",
+            "name": "Ahmed Abdel Rahim"
+        },
+        {
+            "number": 12,
+            "position": "MF",
+            "nationality": "EGY",
+            "name": "Ahmed Rabie"
+        },
+        {
+            "number": 13,
+            "position": "DF",
+            "nationality": "EGY",
+            "name": "Ahmed Abou El Fotouh"
+        },
+        {
+            "number": 14,
+            "position": "MF",
+            "nationality": "EGY",
+            "name": "Ahmed Hamdi"
+        },
+        {
+            "number": 16,
+            "position": "GK",
+            "nationality": "EGY",
+            "name": "Mohamed Sobhy"
+        },
+        {
+            "number": 17,
+            "position": "MF",
+            "nationality": "EGY",
+            "name": "Mohamed Shehata"
+        },
+        {
+            "number": 18,
+            "position": "MF",
+            "nationality": "PLE",
+            "name": "Adam Kaied"
+        },
+        {
+            "number": 19,
+            "position": "MF",
+            "nationality": "EGY",
+            "name": "Abdallah El Said"
+        },
+        {
+            "number": 24,
+            "position": "DF",
+            "nationality": "EGY",
+            "name": "Mohamed Ismail"
+        },
+        {
+            "number": 28,
+            "position": "DF",
+            "nationality": "EGY",
+            "name": "Mahmoud Hamdy(vice-captain)"
+        },
+        {
+            "number": 30,
+            "position": "FW",
+            "nationality": "TUN",
+            "name": "Seifeddine Jaziri"
+        },
+        {
+            "number": 31,
+            "position": "FW",
+            "nationality": "EGY",
+            "name": "Ahmed Sherif"
+        },
+        {
+            "number": 33,
+            "position": "FW",
+            "nationality": "BRA",
+            "name": "Juan Alvina"
+        },
+        {
+            "number": 37,
+            "position": "GK",
+            "nationality": "EGY",
+            "name": "El Mahdy Soliman"
+        },
+        {
+            "number": 38,
+            "position": "DF",
+            "nationality": "KEN",
+            "name": "Baron Ochieng"
+        },
+        {
+            "number": 39,
+            "position": "MF",
+            "nationality": "EGY",
+            "name": "Mohamed El Sayed"
+        },
+        {
+            "number": 46,
+            "position": "GK",
+            "nationality": "EGY",
+            "name": "Mahmoud Ashraf"
+        },
+        {
+            "number": 52,
+            "position": "DF",
+            "nationality": "EGY",
+            "name": "Mohamed Ebrahim"
+        },
+        {
+            "number": 81,
+            "position": "FW",
+            "nationality": "ANG",
+            "name": "Chico Banza"
+        },
+        {
+            "number": 90,
+            "position": "FW",
+            "nationality": "EGY",
+            "name": "Amr Nasser"
+        },
+        {
+            "number": 98,
+            "position": "FW",
+            "nationality": "PLE",
+            "name": "Oday Dabbagh"
+        }
+    ]
+}
